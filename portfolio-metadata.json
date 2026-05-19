@@ -1,0 +1,14 @@
+{
+  "repo": "exoplanet-detection-ml",
+  "title": "Exoplanet Detection Machine Learning",
+  "category": "AI-ML-Projects",
+  "description": "A machine learning project for detecting exoplanets from light-curve data, plus a Gradio light-curve viewer prototype.",
+  "topics": [
+    "machine-learning",
+    "astronomy",
+    "exoplanet",
+    "tensorflow",
+    "lightgbm",
+    "gradio"
+  ]
+}
